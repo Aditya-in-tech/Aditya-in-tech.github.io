@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Sharma — AI Agents &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Aditya Sharma builds AI agent systems, RAG pipelines and production MERN applications. LangChain, LangGraph, LangSmith, OpenSearch, Amazon Neptune, React and Node.js." />
+  <meta name="theme-color" content="#f4f1ea" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aditya Sharma — AI Agents &amp; Full-Stack Engineer" />
+  <meta property="og:description" content="I build AI agents that do real work, and the production web apps they live in." />
+  <meta property="og:image" content="og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=1" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Aditya Sharma",
+    "jobTitle": "Full-Stack Developer",
+    "worksFor": { "@type": "Organization", "name": "Shoshin Tech" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Kolkata", "addressCountry": "IN" },
+    "sameAs": ["https://www.linkedin.com/in/aditya-sharma-024641202/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="header" id="header">
+    <nav class="nav wrap" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Aditya Sharma, home">
+        <span class="brand-dot"></span><span>aditya<span class="brand-dim">.sharma</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#agents">Agents</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a class="btn btn-ink btn-sm" href="#contact">Let's talk</a>
+        <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="live-dot"></span>Full-Stack Developer · AI Agents · RAG · MERN</p>
+        <h1 class="display">
+          I build <em>AI agents</em> that do real work, and the <span class="u">web apps</span> they live in.
+        </h1>
+        <p class="lede">
+          I'm <strong>Aditya Sharma</strong>, a full-stack engineer with 4+ years of experience. I design tool-calling agents with LangGraph,
+          ground them with RAG over <strong>OpenSearch</strong> and <strong>Amazon Neptune</strong>, trace every step in LangSmith, and
+          ship the MERN products around them.
+        </p>
+        <div class="cta">
+          <a href="#agents" class="btn btn-accent">See how my agents work <span aria-hidden="true">↓</span></a>
+          <a href="https://www.linkedin.com/in/aditya-sharma-024641202/" target="_blank" rel="noopener" class="btn btn-line">LinkedIn ↗</a>
+        </div>
+        <ul class="hero-logos" aria-label="Core stack">
+          <li>LangGraph</li><li>LangChain</li><li>LangSmith</li><li>OpenSearch</li><li>Neptune</li><li>React</li><li>Node.js</li><li>MongoDB</li>
+        </ul>
+      </div>
+
+      <!-- Agent console -->
+      <figure class="console reveal" aria-label="Animated demo of an AI agent orchestrator routing requests to tools">
+        <div class="con-head">
+          <span class="con-dots"><i></i><i></i><i></i></span>
+          <span class="con-title">agent-runtime <span class="dim">/ orchestrator</span></span>
+          <span class="con-badge">LangGraph</span>
+        </div>
+
+        <div class="con-body">
+          <div class="msg msg-user">
+            <span class="who">user</span>
+            <p id="cQuery"><span class="type-caret"></span></p>
+          </div>
+
+          <div class="router">
+            <p class="router-label"><span class="spin" id="cSpin"></span><span id="cRouteText">orchestrator: waiting for request…</span></p>
+            <div class="tools" id="cTools">
+              <span class="tool" data-tool="search">web_search</span>
+              <span class="tool" data-tool="browser">browser_automation</span>
+              <span class="tool" data-tool="file">file_analysis</span>
+              <span class="tool" data-tool="rag">rag_retrieve</span>
+            </div>
+          </div>
+
+          <div class="trace">
+            <p class="trace-head"><span>trace</span><span class="dim">LangSmith</span><span class="trace-total" id="cTotal">—</span></p>
+            <ol class="spans" id="cSpans"></ol>
+          </div>
+
+          <div class="msg msg-agent">
+            <span class="who">agent</span>
+            <p id="cAnswer" class="answer"></p>
+          </div>
+        </div>
+        <figcaption class="con-cap">An illustration of the agent patterns I build in production. Example requests, simulated in your browser.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="numbers wrap reveal" aria-label="Highlights">
+    <div class="num"><b><span class="count" data-to="4">4</span>+</b><span>years shipping production software</span></div>
+    <div class="num"><b><span class="count" data-to="30">30</span>%</b><span>app performance gain on MERN platforms</span></div>
+    <div class="num"><b><span class="count" data-to="40">40</span>%</b><span>faster load times on Abhi Cares</span></div>
+    <div class="num"><b><span class="count" data-to="4">4</span></b><span>agent capabilities behind one orchestrator</span></div>
+  </section>
+
+  <!-- AGENTS -->
+  <section class="section" id="agents">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">01 — AI engineering</p>
+        <h2 class="h2">One request in. The <em>right</em> tool, the right context, a traceable answer out.</h2>
+        <p class="sec-sub">At Shoshin Tech I design the agent layer end to end: orchestration, tools, retrieval and observability. Here's the architecture. Click any capability to see what it does.</p>
+      </header>
+
+      <div class="arch reveal">
+        <div class="arch-col arch-in">
+          <div class="a-node a-user"><span class="a-k">input</span><b>User request</b><small>chat, task or file</small></div>
+        </div>
+        <div class="arch-wire" aria-hidden="true"><span class="pulse-dot"></span></div>
+        <div class="arch-col">
+          <div class="a-node a-orch">
+            <span class="a-k">LangGraph · LangChain</span>
+            <b>Orchestrator</b>
+            <small>Classifies intent, picks a capability, manages state and retries across steps.</small>
+          </div>
+        </div>
+        <div class="arch-wire" aria-hidden="true"><span class="pulse-dot" style="animation-delay:.8s"></span></div>
+        <div class="arch-col arch-tools" role="tablist" aria-label="Agent capabilities">
+          <button class="cap" role="tab" aria-selected="true" data-cap="search"><span class="cap-ico">⌕</span><span><b>Web search</b><small>live facts</small></span></button>
+          <button class="cap" role="tab" aria-selected="false" data-cap="browser"><span class="cap-ico">⧉</span><span><b>Browser automation</b><small>act on websites</small></span></button>
+          <button class="cap" role="tab" aria-selected="false" data-cap="file"><span class="cap-ico">▤</span><span><b>File analysis</b><small>docs &amp; data</small></span></button>
+          <button class="cap" role="tab" aria-selected="false" data-cap="rag"><span class="cap-ico">◈</span><span><b>RAG retrieval</b><small>OpenSearch + Neptune</small></span></button>
+        </div>
+        <div class="cap-detail" id="capDetail" role="tabpanel" aria-live="polite"></div>
+        <div class="arch-obs">
+          <span class="a-k">observability</span>
+          <b>LangSmith tracing</b> across every LLM call, tool call and execution path, so failures can be debugged rather than guessed at.
+        </div>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar reveal">
+          <p class="label">Agents</p>
+          <h3>Tool-calling agents</h3>
+          <p>Modular LangGraph workflows for web search, browser automation and file analysis, each one a tool the orchestrator can call with structured inputs.</p>
+        </article>
+        <article class="pillar reveal">
+          <p class="label">Retrieval</p>
+          <h3>Hybrid RAG with a knowledge graph</h3>
+          <p>OpenSearch handles relevant passages and Amazon Neptune handles how entities connect, so answers can follow relationships, not just keywords.</p>
+        </article>
+        <article class="pillar reveal">
+          <p class="label">Reliability</p>
+          <h3>Traced, debuggable LLM systems</h3>
+          <p>LangSmith shows every prompt, tool call and branch. That turns "the agent did something weird" into a specific, fixable step.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-dark" id="projects">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">02 — Products shipped</p>
+        <h2 class="h2">Real users, real payments, <em>real</em> load.</h2>
+        <p class="sec-sub">Full-stack platforms I've built across healthcare, home services and internal tooling.</p>
+      </header>
+
+      <article class="proj reveal">
+        <div class="proj-copy">
+          <p class="proj-meta">Healthcare marketplace · MERN · Azure</p>
+          <h3 class="proj-title">De9to</h3>
+          <p class="proj-tag">A dentist aggregator where patients find a clinic, pick a slot and pay, all in one flow.</p>
+          <ul class="proj-points">
+            <li>Appointment booking with <strong>real-time slot availability</strong></li>
+            <li>Integrated <strong>online payments</strong></li>
+            <li>Secure file uploads to <strong>Azure Blob Storage</strong></li>
+          </ul>
+          <ul class="chips chips-dark"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Azure Blob</li></ul>
+        </div>
+        <div class="proj-visual" aria-hidden="true">
+          <div class="mock booking">
+            <div class="bk-head">
+              <div class="bk-avatar">D9</div>
+              <div><b>Smile Studio Dental</b><small>★ 4.8 · Root canal, cleaning</small></div>
+            </div>
+            <p class="bk-day">Thu, 12 Dec</p>
+            <div class="slots" id="slots">
+              <span>09:30</span><span class="taken">10:00</span><span>10:30</span><span class="taken">11:00</span>
+              <span>11:30</span><span>12:00</span><span class="taken">14:00</span><span>14:30</span>
+              <span>15:00</span><span class="taken">15:30</span><span>16:00</span><span>16:30</span>
+            </div>
+            <div class="bk-pay"><span>Consultation</span><b>₹499</b><span class="bk-btn">Pay &amp; book</span></div>
+            <p class="bk-live"><span class="live-dot"></span>Slots update live as other patients book</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj proj-flip reveal">
+        <div class="proj-copy">
+          <p class="proj-meta">E-commerce + home services · MERN</p>
+          <h3 class="proj-title">Abhi Cares</h3>
+          <p class="proj-tag">A platform that combines a product store with bookable home services.</p>
+          <ul class="proj-points">
+            <li>E-commerce catalogue, cart and checkout</li>
+            <li>Home-service booking alongside product orders</li>
+            <li>Query optimisation that <strong>cut load times by 40%</strong></li>
+          </ul>
+          <ul class="chips chips-dark"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Indexing</li></ul>
+          <a class="text-link" href="https://abhicares.com/" target="_blank" rel="noopener">Visit abhicares.com ↗</a>
+        </div>
+        <div class="proj-visual" aria-hidden="true">
+          <div class="mock perf">
+            <p class="perf-h">Page load time</p>
+            <div class="perf-row"><span>Before</span><div class="perf-bar perf-before"><i></i></div><em>100%</em></div>
+            <div class="perf-row"><span>After</span><div class="perf-bar perf-after"><i></i></div><em>60%</em></div>
+            <p class="perf-big">−40<span>%</span></p>
+            <p class="perf-note">by optimising database queries</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-copy">
+          <p class="proj-meta">Internal tool · HR · Google Cloud</p>
+          <h3 class="proj-title">Employee Management System</h3>
+          <p class="proj-tag">An in-house HR portal that replaced scattered spreadsheets for attendance and performance.</p>
+          <ul class="proj-points">
+            <li>Attendance tracking per employee and team</li>
+            <li>Performance tracking and reviews</li>
+            <li>Document storage on <strong>Google Cloud Storage</strong></li>
+          </ul>
+          <ul class="chips chips-dark"><li>React</li><li>Node.js</li><li>MongoDB</li><li>GCS</li></ul>
+        </div>
+        <div class="proj-visual" aria-hidden="true">
+          <div class="mock ems">
+            <div class="ems-head"><b>Attendance</b><small>Last 12 weeks</small></div>
+            <div class="heat" id="heat"></div>
+            <div class="ems-foot"><span><i class="sw sw0"></i>absent</span><span><i class="sw sw1"></i>half</span><span><i class="sw sw2"></i>present</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">03 — Experience</p>
+        <h2 class="h2">From MERN products to <em>agent systems</em>.</h2>
+      </header>
+
+      <ol class="roles">
+        <li class="role reveal">
+          <div class="role-when"><b>Mar 2025 — Present</b><span>Hyderabad, India</span></div>
+          <div class="role-body">
+            <h3>Full-Stack Developer <span>Shoshin Tech</span></h3>
+            <ul>
+              <li>Designed AI agents in Python with LangChain and LangGraph, built as modular workflows for <strong>web search, browser automation and file analysis</strong>.</li>
+              <li>Built tool-calling agents and an <strong>orchestrator that routes each request</strong> to the right specialised capability.</li>
+              <li>Built a <strong>RAG pipeline on OpenSearch + Amazon Neptune</strong> for knowledge-driven answers across connected data.</li>
+              <li>Integrated <strong>LangSmith tracing</strong>, which gave the team visibility into LLM interactions, tool calls and execution paths.</li>
+              <li>Kept scaling MERN applications: <strong>30% faster</strong>, with secure auth, database optimisation and third-party integrations.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="role reveal">
+          <div class="role-when"><b>Oct 2023 — Mar 2025</b><span>Remote · Lucknow</span></div>
+          <div class="role-body">
+            <h3>Software Development Engineer <span>Easesmith</span></h3>
+            <ul>
+              <li>Built and maintained scalable MERN applications and made them <strong>30% faster</strong> through frontend and backend optimisation.</li>
+              <li>Designed REST APIs with secure authentication and authorisation using <strong>JWT, OAuth and Firebase Auth</strong>.</li>
+              <li>Sped up MongoDB with query optimisation and indexing.</li>
+              <li>Integrated <strong>Razorpay</strong> payment flows and other third-party services, and mentored teammates through code reviews.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="role reveal">
+          <div class="role-when"><b>Mar 2022 — Oct 2023</b><span>Remote · Kolkata</span></div>
+          <div class="role-body">
+            <h3>MERN Stack Developer <span>QuickLet Educations</span></h3>
+            <ul>
+              <li>Built interactive React interfaces and secure Node/Express APIs for e-commerce workflows.</li>
+              <li>Integrated <strong>Razorpay</strong> and <strong>Google Maps</strong>.</li>
+              <li>Made production interfaces responsive and consistent across browsers.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="toolkit reveal">
+        <div><h4>AI / LLM</h4><p>Python · LangChain · LangGraph · LangSmith · Tool calling · RAG</p></div>
+        <div><h4>Search &amp; graph</h4><p>OpenSearch · Amazon Neptune</p></div>
+        <div><h4>Frontend</h4><p>React · Redux · Tailwind · shadcn/ui · Material UI · Framer Motion</p></div>
+        <div><h4>Backend</h4><p>Node.js · Express · REST · Microservices · JWT / OAuth</p></div>
+        <div><h4>Data &amp; cloud</h4><p>MongoDB · Mongoose · Firebase · Azure Blob · Google Cloud Storage</p></div>
+        <div><h4>Quality</h4><p>Mocha · Chai · Postman · Git · code review</p></div>
+      </div>
+
+      <div class="edu reveal">
+        <div><p class="label">Education</p><p><b>B.Tech, Computer Science &amp; Engineering</b><br />Maulana Abul Kalam Azad University of Technology · 2021</p></div>
+        <div><p class="label">Certification</p><p><b>Full-Stack Web Development</b><br />LetsUpgrade</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner reveal">
+      <p class="label">04 — Contact</p>
+      <h2 class="contact-h">Building with LLMs?<br /><em>Let's make it work in production.</em></h2>
+      <p class="contact-sub">I'm open to roles and projects in AI agents, RAG and full-stack product engineering.</p>
+      <div class="cta cta-center">
+        <a class="btn btn-accent btn-lg" href="mailto:aditya22950@gmail.com">aditya22950@gmail.com</a>
+        <button class="btn btn-line-light btn-lg" type="button" id="copyEmail" data-email="aditya22950@gmail.com">Copy email</button>
+      </div>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/aditya-sharma-024641202/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://abhicares.com/" target="_blank" rel="noopener">Abhi Cares ↗</a></li>
+      </ul>
+    </div>
+    <footer class="footer wrap">
+      <span>© <span id="year">2026</span> Aditya Sharma</span>
+      <span>Kolkata, India · Built with plain HTML, CSS &amp; JS</span>
+    </footer>
+  </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="main.js?v=1"></script>
+</body>
+</html>
